@@ -27,7 +27,6 @@ void readMasterInput(){
     }
     lastState = currentState;
   }
-  
 }
 
 void dmxUpdate(){
